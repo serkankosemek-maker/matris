@@ -1,0 +1,5 @@
+sources:
+  - ufo/Matris-Regular.ufo
+  - ufo/MatrisKod-Regular.ufo
+buildVariable: false
+buildOTF: false
